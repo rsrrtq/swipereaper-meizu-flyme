@@ -129,6 +129,12 @@ python3 adapt/patch-swipereaperd.py bin/swipereaperd
 [INFO]  Force-stopped io.github.mangi.eta (task #423, user 0, reason=remove-task)
 ```
 
+## 校验和
+
+```
+400f22a43f6335eef3b5fa9806744b89c17b5dd5f0f68d0e6cd0ddc8443801f8  SwipeReaper-v1.2.1-meizu-flyme.zip
+```
+
 ## 目录结构
 
 ```
