@@ -1,0 +1,4 @@
+module_version=1.2.1
+module_version_code=10201
+rustc 1.100.1 (20ddd0171 2026-11-25)
+ndk_version= 27.3.13750724
